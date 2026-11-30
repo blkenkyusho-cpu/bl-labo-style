@@ -25,10 +25,10 @@
 }
 .bl-trial-2026__eyebrow {
   display:inline-block;
-  font-size:13px;
-  font-weight:700;
-  letter-spacing:.04em;
-  margin-bottom:4px;
+  font-size:16px;
+  font-weight:800;
+  letter-spacing:.05em;
+  margin-bottom:5px;
 }
 .bl-trial-2026__header h2 {
   margin:0;
@@ -153,7 +153,7 @@
   .bl-trial-2026 {margin:14px auto 24px;}
   .bl-trial-2026__header {padding:15px 11px;}
   .bl-trial-2026__header h2 {font-size:21px;}
-  .bl-trial-2026__eyebrow {font-size:12px;}
+  .bl-trial-2026__eyebrow {font-size:14px;}
   .bl-trial-2026__body {padding:12px;}
   .bl-trial-2026__offer {padding:17px 9px 15px;}
   .bl-trial-2026__regular {font-size:13px;}
