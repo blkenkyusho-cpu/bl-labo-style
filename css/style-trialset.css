@@ -406,3 +406,16 @@
   background:#edf1f3;
   border-color:#c4cbd1;
 }
+
+/* 黄緑版：外側もコーラル版と同じニュートラルグレーへ統一。緑はヘッダー・バッジ・アクセントのみ */
+.bl-trial-2026.theme-lime {
+  --trial-border:#dedfe2;
+  --trial-text:#333b43;
+}
+.bl-trial-2026.theme-lime .bl-trial-2026__body {
+  background:#fafafa;
+}
+.bl-trial-2026.theme-lime .bl-trial-2026__offer {
+  background:#fff;
+  border-color:#dfe1e4;
+}
