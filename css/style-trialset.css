@@ -419,3 +419,68 @@
   background:#fff;
   border-color:#dfe1e4;
 }
+
+/* 2026-11-30 会員登録とログイン案内：お試しセットの下部 */
+.bl-trial-2026__member {
+  margin-top:18px;
+  padding:18px;
+  border:1px solid #d7dde2;
+  border-radius:12px;
+  background:#f6f8fa;
+  color:#35434b;
+}
+.bl-trial-2026__member h3 {
+  margin:0 0 8px;
+  padding:0;
+  border:0;
+  color:#35434b;
+  font-size:19px;
+  font-weight:800;
+  line-height:1.5;
+}
+.bl-trial-2026__member p {
+  margin:0;
+  font-size:15px;
+  line-height:1.75;
+}
+.bl-trial-2026__member-links {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+  margin-top:14px;
+}
+.bl-trial-2026__member-link {
+  display:block;
+  padding:12px 14px;
+  border:1px solid #d4dce2;
+  border-radius:9px;
+  background:#fff;
+  text-decoration:none !important;
+}
+.bl-trial-2026__member-link span {
+  display:block;
+  font-size:13px;
+  color:#59636c;
+  font-weight:500;
+  line-height:1.5;
+}
+.bl-trial-2026__member-link strong {
+  display:block;
+  margin-top:4px;
+  color:#176a98;
+  font-size:16px;
+  font-weight:800;
+  line-height:1.5;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+.bl-trial-2026__member-link:hover {background:#f0f7fc;border-color:#b1c8d8;}
+.bl-trial-2026__member-link:focus-visible {outline:2px solid #176a98;outline-offset:2px;}
+@media(max-width:480px) {
+  .bl-trial-2026__member {padding:14px 12px;margin-top:14px;}
+  .bl-trial-2026__member h3 {font-size:18px;}
+  .bl-trial-2026__member p {font-size:15px;}
+  .bl-trial-2026__member-links {grid-template-columns:1fr;gap:8px;margin-top:12px;}
+  .bl-trial-2026__member-link {padding:11px 12px;}
+  .bl-trial-2026__member-link strong {font-size:16px;}
+}
