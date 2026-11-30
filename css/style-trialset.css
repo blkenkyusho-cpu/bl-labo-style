@@ -199,3 +199,103 @@
 .bl-trial-2026.theme-coral .bl-trial-2026__items li { background:#fff0f1; color:#63363b; }
 .bl-trial-2026.theme-coral .bl-trial-2026__items li::before { color:#d7505d; }
 .bl-trial-2026.theme-coral .bl-trial-2026__items li strong { color:#996268; }
+
+/* 2026-11-30 視認性改善：ヘッダー白抜き・セット内容強調
+   明るい配色は残しつつ、白文字が埋もれないようヘッダーを少し濃くする。
+*/
+.bl-trial-2026.theme-lime .bl-trial-2026__header {
+  background:linear-gradient(115deg,#5dad3a,#40862c);
+}
+.bl-trial-2026.theme-coral .bl-trial-2026__header {
+  background:linear-gradient(115deg,#f35a63,#d6404b);
+}
+.bl-trial-2026.theme-lime .bl-trial-2026__header h2,
+.bl-trial-2026.theme-lime .bl-trial-2026__eyebrow,
+.bl-trial-2026.theme-coral .bl-trial-2026__header h2,
+.bl-trial-2026.theme-coral .bl-trial-2026__eyebrow {
+  color:#fff;
+  text-shadow:0 1px 2px rgba(0,0,0,.28);
+}
+
+/* 重要な商品内訳を、大きな文字と見分けやすい枠で見せる */
+.bl-trial-2026__contents {
+  padding:18px;
+}
+.bl-trial-2026__contents h3 {
+  margin:0 0 14px;
+  padding:8px 12px;
+  border-bottom:0;
+  border-left:5px solid currentColor;
+  border-radius:4px;
+  font-size:22px;
+  line-height:1.4;
+}
+.bl-trial-2026__items {
+  gap:10px 12px;
+}
+.bl-trial-2026__items li {
+  padding:13px 12px;
+  border:1px solid rgba(61,110,44,.16);
+  font-size:17px;
+  font-weight:700;
+  line-height:1.45;
+}
+.bl-trial-2026__items li::before {
+  font-size:16px;
+}
+.bl-trial-2026__items li strong {
+  font-size:15px;
+  font-weight:800;
+  color:#334e32;
+}
+.bl-trial-2026.theme-lime .bl-trial-2026__contents h3 {
+  background:#eaf6e2;
+  color:#376d26;
+}
+.bl-trial-2026.theme-lime .bl-trial-2026__items li {
+  border-color:#d2e7c6;
+  background:#eef8e9;
+  color:#234d28;
+}
+.bl-trial-2026.theme-coral .bl-trial-2026__contents h3 {
+  background:#fff0f1;
+  color:#ab3643;
+}
+.bl-trial-2026.theme-coral .bl-trial-2026__items li {
+  border-color:#f1d2d5;
+  background:#fff1f2;
+  color:#683038;
+}
+.bl-trial-2026.theme-coral .bl-trial-2026__items li strong {
+  color:#65333a;
+}
+@media(max-width:480px) {
+  .bl-trial-2026__contents {
+    padding:13px 11px;
+  }
+  .bl-trial-2026__contents h3 {
+    margin-bottom:10px;
+    padding:8px 10px;
+    font-size:19px;
+  }
+  .bl-trial-2026__items {
+    grid-template-columns:1fr;
+    gap:7px;
+  }
+  .bl-trial-2026__items li {
+    flex-wrap:nowrap;
+    justify-content:space-between;
+    padding:11px 12px;
+    gap:7px;
+    font-size:16px;
+    line-height:1.4;
+  }
+  .bl-trial-2026__items li span {
+    flex:1;
+    min-width:0;
+  }
+  .bl-trial-2026__items li strong {
+    margin-left:0;
+    font-size:15px;
+  }
+}
