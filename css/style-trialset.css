@@ -577,3 +577,45 @@
     font-size:1.15em;
   }
 }
+
+/* 2026-11-30 割引額を枠で強調・購入回数の注意を大きく表示 */
+.bl-trial-2026 .bl-trial-2026__save {
+  display:block;
+  box-sizing:border-box;
+  width:fit-content;
+  max-width:100%;
+  margin:17px auto 0;
+  padding:8px 20px;
+  border:1px solid #e1afb2;
+  border-radius:8px;
+  background:#fff7f7;
+  color:#aa3037;
+  font-size:19px;
+  font-weight:800;
+  line-height:1.6;
+}
+.bl-trial-2026 .bl-trial-2026__save strong {
+  font-weight:900;
+  text-decoration:none;
+}
+.bl-trial-2026 .bl-trial-2026__limit {
+  margin:13px 0 0;
+  font-size:17px;
+  font-weight:800;
+  color:#424b53;
+  line-height:1.55;
+}
+@media(max-width:480px) {
+  .bl-trial-2026 .bl-trial-2026__save {
+    margin-top:14px;
+    padding:8px 10px;
+    font-size:16px;
+  }
+  .bl-trial-2026 .bl-trial-2026__save strong {
+    font-size:1.1em;
+  }
+  .bl-trial-2026 .bl-trial-2026__limit {
+    margin-top:12px;
+    font-size:16px;
+  }
+}
