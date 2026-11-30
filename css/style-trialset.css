@@ -299,3 +299,78 @@
     font-size:15px;
   }
 }
+
+/* 2026-11-30 コーラル版のセット内容を中立色へ。
+   赤系はヘッダーと価格に残し、内訳は読みやすいグレーに整理。 */
+.bl-trial-2026.theme-coral {
+  --trial-border:#dedfe2;
+  --trial-text:#333b43;
+}
+.bl-trial-2026.theme-coral .bl-trial-2026__body {
+  background:#fafafa;
+}
+.bl-trial-2026.theme-coral .bl-trial-2026__offer,
+.bl-trial-2026.theme-coral .bl-trial-2026__contents {
+  background:#fff;
+  border-color:#dfe1e4;
+}
+.bl-trial-2026.theme-coral .bl-trial-2026__contents h3 {
+  background:#f3f4f5;
+  color:#37414a;
+  border-left-color:#de5962;
+}
+.bl-trial-2026.theme-coral .bl-trial-2026__items li {
+  background:#f8f9fa;
+  border-color:#dfe3e7;
+  color:#273640;
+}
+.bl-trial-2026.theme-coral .bl-trial-2026__items li::before {
+  color:#c9555d;
+}
+.bl-trial-2026.theme-coral .bl-trial-2026__items li strong {
+  color:#5b636b;
+}
+
+/* 商品ページへのリンク：商品名が青・下線、カード内の行全体をタップできる */
+.bl-trial-2026 .bl-trial-2026__items li {
+  padding:0 0 0 12px;
+}
+.bl-trial-2026 .bl-trial-2026__item-link {
+  display:flex;
+  flex:1;
+  min-width:0;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  padding:12px 12px 12px 2px;
+  color:#176a98 !important;
+  text-decoration:none !important;
+  line-height:1.5;
+}
+.bl-trial-2026 .bl-trial-2026__item-link span {
+  flex:1;
+  min-width:0;
+  color:#176a98 !important;
+  text-decoration:underline;
+  text-underline-offset:2px;
+  font-weight:700;
+}
+.bl-trial-2026 .bl-trial-2026__item-link strong {
+  flex:none;
+  font-size:15px;
+  text-decoration:none;
+}
+.bl-trial-2026 .bl-trial-2026__item-link:focus-visible {
+  outline:2px solid #176a98;
+  outline-offset:-2px;
+  border-radius:6px;
+}
+@media(max-width:480px) {
+  .bl-trial-2026 .bl-trial-2026__items li {
+    padding:0 0 0 12px;
+  }
+  .bl-trial-2026 .bl-trial-2026__item-link {
+    padding:11px 12px 11px 2px;
+    gap:8px;
+  }
+}
