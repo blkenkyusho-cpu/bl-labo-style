@@ -484,3 +484,49 @@
   .bl-trial-2026__member-link {padding:11px 12px;}
   .bl-trial-2026__member-link strong {font-size:16px;}
 }
+
+/* 送料無料の強調表示（2026-11-30） */
+.bl-trial-2026 .bl-trial-2026__offer-tag {
+  display:inline-flex;
+  flex-direction:column;
+  align-items:center;
+  gap:2px;
+  padding:8px 26px 10px;
+  border:1px solid #b3ccaa;
+  border-radius:12px;
+  font-size:14px;
+  font-weight:700;
+  line-height:1.3;
+}
+.bl-trial-2026 .bl-trial-2026__offer-tag strong {
+  display:block;
+  font-size:23px;
+  font-weight:900;
+  letter-spacing:.06em;
+  line-height:1.25;
+}
+.bl-trial-2026.theme-lime .bl-trial-2026__offer-tag {
+  background:#edf8e8;
+  border-color:#b5d8a7;
+  color:#426934;
+}
+.bl-trial-2026.theme-lime .bl-trial-2026__offer-tag strong {
+  color:#27701e;
+}
+.bl-trial-2026.theme-coral .bl-trial-2026__offer-tag {
+  background:#fff0f1;
+  border-color:#f3c6c9;
+  color:#9e4952;
+}
+.bl-trial-2026.theme-coral .bl-trial-2026__offer-tag strong {
+  color:#bc3744;
+}
+@media(max-width:480px) {
+  .bl-trial-2026 .bl-trial-2026__offer-tag {
+    padding:8px 22px 9px;
+    font-size:13px;
+  }
+  .bl-trial-2026 .bl-trial-2026__offer-tag strong {
+    font-size:21px;
+  }
+}
