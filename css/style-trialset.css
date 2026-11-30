@@ -168,3 +168,34 @@
   .bl-trial-2026__items li span {flex-basis:calc(100% - 20px);}
   .bl-trial-2026__items li strong {margin-left:18px;font-size:12px;}
 }
+
+/* 選べる配色：HTMLの<section>に theme-lime または theme-coral を追加 */
+
+/* 黄緑：以前のセット案内の明るさを引き継ぐ */
+.bl-trial-2026.theme-lime {
+  --trial-green:#8dd35f;
+  --trial-border:#b8dca1;
+  --trial-text:#2d4727;
+}
+.bl-trial-2026.theme-lime .bl-trial-2026__header h2,
+.bl-trial-2026.theme-lime .bl-trial-2026__eyebrow { color:#27481c; }
+.bl-trial-2026.theme-lime .bl-trial-2026__body { background:#f8fdf4; }
+.bl-trial-2026.theme-lime .bl-trial-2026__offer-tag { background:#e5f6d9; color:#365d20; }
+.bl-trial-2026.theme-lime .bl-trial-2026__contents h3 { color:#3d7228; border-bottom-color:#a9d48c; }
+.bl-trial-2026.theme-lime .bl-trial-2026__items li { background:#f0f9e9; color:#34532a; }
+.bl-trial-2026.theme-lime .bl-trial-2026__items li::before { color:#4b912e; }
+
+/* コーラル：商品のメインバナーの赤 #ff5555 に合わせる */
+.bl-trial-2026.theme-coral {
+  --trial-green:#ff5555;
+  --trial-border:#f2bcc0;
+  --trial-text:#532d33;
+}
+.bl-trial-2026.theme-coral .bl-trial-2026__header h2,
+.bl-trial-2026.theme-coral .bl-trial-2026__eyebrow { color:#57212b; }
+.bl-trial-2026.theme-coral .bl-trial-2026__body { background:#fff8f8; }
+.bl-trial-2026.theme-coral .bl-trial-2026__offer-tag { background:#ffe6e7; color:#9e3340; }
+.bl-trial-2026.theme-coral .bl-trial-2026__contents h3 { color:#ac3b48; border-bottom-color:#efb0b5; }
+.bl-trial-2026.theme-coral .bl-trial-2026__items li { background:#fff0f1; color:#63363b; }
+.bl-trial-2026.theme-coral .bl-trial-2026__items li::before { color:#d7505d; }
+.bl-trial-2026.theme-coral .bl-trial-2026__items li strong { color:#996268; }
