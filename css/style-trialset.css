@@ -619,3 +619,31 @@
     font-size:16px;
   }
 }
+
+/* お試しセット：本文セクション見出し（左コーラルライン＋薄いグレー） */
+/* 上の販売案内ブロックの外に置くため、単独の専用クラスを使用 */
+h2.bl-trial-detail-2026__heading {
+  box-sizing:border-box;
+  display:block;
+  width:100%;
+  margin:32px 0 18px;
+  padding:12px 16px;
+  border:0;
+  border-left:5px solid #ed626b;
+  border-radius:4px;
+  background:#f3f4f5;
+  color:#363c42;
+  font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+  font-size:22px;
+  font-weight:800;
+  line-height:1.5;
+  text-align:left;
+}
+@media(max-width:480px) {
+  h2.bl-trial-detail-2026__heading {
+    margin:26px 0 14px;
+    padding:11px 12px;
+    font-size:19px;
+    line-height:1.5;
+  }
+}
