@@ -331,7 +331,8 @@
   color:#5b636b;
 }
 
-/* 商品ページへのリンク：商品名が青・下線、カード内の行全体をタップできる */
+/* セット内容：商品名と容量を左寄せで隣接させる。
+   文字は通常色、リンクはカード全体をタップ可能。 */
 .bl-trial-2026 .bl-trial-2026__items li {
   padding:0 0 0 12px;
 }
@@ -340,25 +341,30 @@
   flex:1;
   min-width:0;
   align-items:center;
-  justify-content:space-between;
-  gap:10px;
+  justify-content:flex-start;
+  gap:6px;
   padding:12px 12px 12px 2px;
-  color:#176a98 !important;
+  color:#39434b !important;
   text-decoration:none !important;
   line-height:1.5;
 }
 .bl-trial-2026 .bl-trial-2026__item-link span {
-  flex:1;
+  flex:0 1 auto;
   min-width:0;
-  color:#176a98 !important;
-  text-decoration:underline;
-  text-underline-offset:2px;
+  color:#39434b !important;
+  text-decoration:none !important;
   font-weight:700;
 }
 .bl-trial-2026 .bl-trial-2026__item-link strong {
   flex:none;
+  white-space:nowrap;
   font-size:15px;
+  color:#5b636b;
   text-decoration:none;
+}
+.bl-trial-2026.theme-coral .bl-trial-2026__items li:hover {
+  background:#edf1f3;
+  border-color:#c4cbd1;
 }
 .bl-trial-2026 .bl-trial-2026__item-link:focus-visible {
   outline:2px solid #176a98;
@@ -371,6 +377,6 @@
   }
   .bl-trial-2026 .bl-trial-2026__item-link {
     padding:11px 12px 11px 2px;
-    gap:8px;
+    gap:6px;
   }
 }
