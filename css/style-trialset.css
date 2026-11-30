@@ -530,3 +530,50 @@
     font-size:21px;
   }
 }
+
+/* 2026-11-30 送料無料と割引額の視認性を上げる */
+.bl-trial-2026 .bl-trial-2026__offer-tag {
+  padding:10px 30px 12px;
+  gap:4px;
+  font-size:15px;
+  line-height:1.35;
+}
+.bl-trial-2026 .bl-trial-2026__offer-tag strong {
+  font-size:29px;
+  line-height:1.2;
+  font-weight:900;
+  letter-spacing:.04em;
+}
+.bl-trial-2026 .bl-trial-2026__save {
+  margin:15px 0 0;
+  font-size:19px;
+  font-weight:800;
+  line-height:1.6;
+  color:#a52c32;
+}
+.bl-trial-2026 .bl-trial-2026__save strong {
+  font-size:1.18em;
+  font-weight:900;
+  text-decoration:underline;
+  text-decoration-thickness:2px;
+  text-underline-offset:4px;
+}
+.bl-trial-2026 .bl-trial-2026__limit {
+  margin-top:11px;
+}
+@media(max-width:480px) {
+  .bl-trial-2026 .bl-trial-2026__offer-tag {
+    padding:9px 24px 11px;
+    font-size:14px;
+  }
+  .bl-trial-2026 .bl-trial-2026__offer-tag strong {
+    font-size:26px;
+  }
+  .bl-trial-2026 .bl-trial-2026__save {
+    margin-top:13px;
+    font-size:17px;
+  }
+  .bl-trial-2026 .bl-trial-2026__save strong {
+    font-size:1.15em;
+  }
+}
