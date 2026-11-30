@@ -1,0 +1,170 @@
+/* BLオリジナル玄米お試しセット：ページ上部案内
+   CSSはこのブロックに限定し、他の商品ページには影響させない
+   2026-11-30
+*/
+.bl-trial-2026 {
+  --trial-green:#3f782f;
+  --trial-border:#cbdcbd;
+  --trial-text:#2e3c2f;
+  box-sizing:border-box;
+  width:100%;
+  max-width:850px;
+  margin:18px auto 30px;
+  font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+  font-size:16px;
+  line-height:1.7;
+  color:var(--trial-text);
+}
+.bl-trial-2026 *, .bl-trial-2026 *::before, .bl-trial-2026 *::after {box-sizing:border-box;}
+.bl-trial-2026__header {
+  padding:19px 18px 20px;
+  text-align:center;
+  background:var(--trial-green);
+  border-radius:12px 12px 0 0;
+  color:#fff;
+}
+.bl-trial-2026__eyebrow {
+  display:inline-block;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.04em;
+  margin-bottom:4px;
+}
+.bl-trial-2026__header h2 {
+  margin:0;
+  padding:0;
+  border:0;
+  color:#fff;
+  font-size:clamp(21px,3vw,28px);
+  font-weight:800;
+  letter-spacing:.025em;
+  line-height:1.4;
+}
+.bl-trial-2026__body {
+  padding:20px;
+  border:1px solid var(--trial-border);
+  border-top:0;
+  border-radius:0 0 12px 12px;
+  background:#f8fcf5;
+}
+.bl-trial-2026__offer {
+  padding:20px 16px 17px;
+  background:#fff;
+  border:1px solid #dbe5d4;
+  border-radius:12px;
+  text-align:center;
+}
+.bl-trial-2026__offer-tag {
+  display:inline-block;
+  padding:4px 12px;
+  border-radius:999px;
+  background:#e9f4e3;
+  color:#326b26;
+  font-size:14px;
+  font-weight:800;
+}
+.bl-trial-2026__regular {
+  margin:13px 0 3px;
+  color:#666;
+  font-size:15px;
+}
+.bl-trial-2026__regular s {color:#999;}
+.bl-trial-2026__price {
+  display:flex;
+  align-items:baseline;
+  justify-content:center;
+  flex-wrap:wrap;
+  column-gap:6px;
+  row-gap:0;
+  margin:0;
+  color:#bb3232;
+  line-height:1.2;
+}
+.bl-trial-2026__price-label {font-size:15px;font-weight:700;}
+.bl-trial-2026__price strong {
+  font-size:clamp(37px,6vw,52px);
+  font-weight:900;
+  letter-spacing:-.015em;
+}
+.bl-trial-2026__price-unit {font-size:15px;font-weight:700;white-space:nowrap;}
+.bl-trial-2026__save {
+  margin:10px 0 0;
+  font-size:16px;
+  color:#b52d2d;
+  font-weight:700;
+}
+.bl-trial-2026__save strong {font-size:1.2em;}
+.bl-trial-2026__limit {
+  margin:8px 0 0;
+  font-size:14px;
+  color:#555;
+}
+.bl-trial-2026__contents {
+  margin-top:18px;
+  padding:16px;
+  border:1px solid var(--trial-border);
+  border-radius:12px;
+  background:#fff;
+}
+.bl-trial-2026__contents h3 {
+  margin:0 0 13px;
+  padding:0 0 9px;
+  border-bottom:2px solid #a3c98e;
+  font-size:19px;
+  line-height:1.5;
+  font-weight:800;
+  color:#346528;
+}
+.bl-trial-2026__items {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:9px 12px;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+.bl-trial-2026__items li {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:5px;
+  min-width:0;
+  padding:10px 12px;
+  border-radius:8px;
+  background:#f2f8ee;
+  color:#32462f;
+  font-size:15px;
+  line-height:1.45;
+}
+.bl-trial-2026__items li::before{
+  content:"✓";
+  flex:none;
+  color:#448632;
+  font-weight:800;
+}
+.bl-trial-2026__items li span {min-width:0;flex:1;}
+.bl-trial-2026__items li strong {
+  white-space:nowrap;
+  font-size:13px;
+  font-weight:700;
+  color:#537047;
+}
+@media(max-width:480px) {
+  .bl-trial-2026 {margin:14px auto 24px;}
+  .bl-trial-2026__header {padding:15px 11px;}
+  .bl-trial-2026__header h2 {font-size:21px;}
+  .bl-trial-2026__eyebrow {font-size:12px;}
+  .bl-trial-2026__body {padding:12px;}
+  .bl-trial-2026__offer {padding:17px 9px 15px;}
+  .bl-trial-2026__regular {font-size:13px;}
+  .bl-trial-2026__price-label {font-size:13px;}
+  .bl-trial-2026__price strong {font-size:39px;}
+  .bl-trial-2026__price-unit {font-size:13px;}
+  .bl-trial-2026__save {font-size:15px;}
+  .bl-trial-2026__contents {padding:13px 11px;}
+  .bl-trial-2026__contents h3 {font-size:18px;}
+  .bl-trial-2026__items {gap:7px;grid-template-columns:repeat(2,minmax(0,1fr));}
+  .bl-trial-2026__items li {flex-wrap:wrap;justify-content:flex-start;padding:9px 8px;font-size:13px;gap:4px;}
+  .bl-trial-2026__items li span {flex-basis:calc(100% - 20px);}
+  .bl-trial-2026__items li strong {margin-left:18px;font-size:12px;}
+}
