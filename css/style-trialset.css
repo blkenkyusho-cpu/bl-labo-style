@@ -673,3 +673,37 @@ h2.bl-trial-detail-2026__heading {
     line-height:1.85;
   }
 }
+
+/* 購入条件を会員案内に集約（2026-11-30） */
+.bl-trial-2026__member-conditions {
+  margin:14px 0 0;
+  padding:13px 14px;
+  border:1px solid #dfe3e7;
+  border-radius:8px;
+  background:#fff;
+}
+.bl-trial-2026__member-conditions-title {
+  margin:0 0 7px !important;
+  color:#424b53;
+  font-size:15px !important;
+  line-height:1.5 !important;
+  font-weight:800;
+}
+.bl-trial-2026__member-conditions-list {
+  margin:0;
+  padding-left:1.35em;
+  list-style:disc;
+  color:#424b53;
+  font-size:15px;
+  line-height:1.7;
+}
+.bl-trial-2026__member-conditions-list li {
+  margin:0 0 5px;
+  padding:0;
+}
+.bl-trial-2026__member-conditions-list li:last-child {margin-bottom:0;}
+@media(max-width:480px) {
+  .bl-trial-2026__member-conditions {margin-top:12px;padding:11px 12px;}
+  .bl-trial-2026__member-conditions-title {font-size:15px !important;}
+  .bl-trial-2026__member-conditions-list {font-size:14px;line-height:1.75;}
+}
