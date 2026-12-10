@@ -324,6 +324,11 @@
     white-space: nowrap;
   }
 
+  /* 休業期間をスマホで2行表示する場合 */
+  .shop-holiday-period:has(.shop-holiday-sp-br) {
+    font-size: clamp(19px, 6vw, 26px);
+  }
+
   .shop-holiday-order-note {
     margin-bottom: 30px;
     padding: 12px 8px;
